@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 5443 条
+  拿到 5144 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -16,7 +16,7 @@
   [OK] SAP (successfactors)
   [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
   [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
-  [失败] Salesforce (workday): HTTPError 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
+  [OK] Salesforce (workday)
   [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
   [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
   [OK] AMD (phenom)
@@ -44,19 +44,11 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2814 条
+  拿到 2837 条
 
-过滤后 88 / 8257 条符合关键词+地点
+过滤后 92 / 7981 条符合关键词+地点
 
-★ 新职位 9 条
-  · DevOps/ML Engineer (m/f/d) — Machine Learning Reply
-  · Software Engineer .NET & Platform (m/w/d) — Everfield
-  · Initiativbewerbung IT, Consulting & Softwareentwicklung (w/m — BBHT Beratungsgesellschaft mbH
-  · Software Engineer, Clinical AI Devices — DeepHealth
-  · Machine Learning Engineer – Models in Production (m/f/d) — advanced engineering GmbH
-  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
-  · Développeur fullstack confirmé H/F (C#, .Net, Angular) — N2JSoft
-  · DevOps Engineer W/M (remote) 🇪🇺 — Pennylane SAS
-  · DevOps/ML Engineer (m/f/d) — Machine Learning Reply
+★ 新职位 1 条
+  · Software Engineer (m/w/d) Backend, Security und Infrastruktu — ALPHA Software GmbH
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
