@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 6112 条
+  拿到 6093 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -44,23 +44,18 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2811 条
+  拿到 2822 条
 
-过滤后 83 / 8923 条符合关键词+地点
+过滤后 73 / 8915 条符合关键词+地点
 
-★ 新职位 13 条
-  · Payload Flight Software Engineer — Constellrgmbh
-  · Platform Engineer — Manygroup
-  · Fullstack-Entwickler:in TypeScript / Next.js (m/w/d) — TomorrowMind GmbH
-  · Full-Stack-Entwickler (KI-Startup FinTech) — adric
-  · Platform Engineer – Cloud & ML Platform (m/f/d) — Quantum-Systems GmbH
-  · Applied AI Engineer, Enterprise — anthropic
-  · Junior Softwareentwickler Backend  / Cobol  Settlement Dev & — Objectway
-  · Entwickler / Spezialist Meldewesen / Bankbilanzen  (m/w/d) — Objectway
-  · Full Stack Engineer — Redwoodsoftware
-  · Platform Engineer – Cloud & ML Platform (m/f/d) — Quantum-Systems GmbH
-  · Intermediate Software Engineer, Security Factory: Vulnerabil — gitlab
-  · Backend Engineer (Python),AI Engineering: Agent Foundations — gitlab
-  · Fullstack Engineer (m/w/d) — Steadforce
+★ 新职位 8 条
+  · Applied AI Engineer — Mistral.ai
+  · Backend Engineer (Go), Primitives: Workflow Engine — gitlab
+  · Backend Engineer — Duna
+  · Computer Vision & AI Engineer - Interceptor C‑UAS (m/f/d) — Quantum-Systems GmbH
+  · Web Developer — Companion Group Ltd
+  · Entwicklungsingenieur Leichtbau & Composites (m/w/d) — Forward Engineering GmbH
+  · Junior AI Software Developer & Mendix Consultant (w/m/d) — Blueberk
+  · Java Softwareentwickler/in mit Karriereambitionen - jetzt mi — Auralis Group
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
