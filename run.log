@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 6252 条
+  拿到 6305 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -14,11 +14,11 @@
   [OK] Infineon (Neubiberg) (successfactors)
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
-  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
-  [失败] Salesforce (workday): HTTPError 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
-  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-  [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
+  [OK] Intel (workday)
+  [OK] NVIDIA (workday)
+  [OK] Salesforce (workday)
+  [OK] Adobe (workday)
+  [OK] Micron (workday)
   [OK] AMD (phenom)
   [OK] Cloudflare (greenhouse)
   [OK] Palantir (lever)
@@ -44,24 +44,22 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2790 条
+  拿到 2812 条
 
-过滤后 82 / 9042 条符合关键词+地点
+过滤后 84 / 9117 条符合关键词+地点
 
-★ 新职位 14 条
-  · Software Engineer, Autonomy — Swarmaero
-  · Softwareingenieur Plantmanagement (m/w/d) Erneuerbare Energi — VISPIRON GmbH
-  · Freelance Webentwickler (m/w/d) — vOffice Software
-  · Forward Deployed AI Engineer (m/f/d) – Multi-Agent Systems & — advanced engineering GmbH
-  · Software-Entwickler (m/w/x) für Qt-basierte Bedienoberfläche — K-tronik GmbH
-  · AI Software Engineer (m/w/d) — Cyrus Digital GmbH
-  · AI Entwickler (m/w/d) — Cyrus Digital GmbH
-  · Software Engineer - Production Systems (all genders) — Tonies
-  · AI Engineer - RL Post-Training and Agentic Systems — Vesoma
-  · AI Engineer - Large Scale Pre-Training — Vesoma
-  · AI Engineer - Simulation Environments — Vesoma
-  · AIoT Backend Developer — Concept Reply GmbH
-  · AI Platform Engineer (m/w/d) — ANGEHEUERT GmbH
-  · iOS Developer — Dawn Technology
+★ 新职位 12 条
+  · AI/ML Engineer (m/f/d) — Particula
+  · Software Engineer – Robotics Swarming (All Genders) — Skdse
+  · Frontend Engineer - Agentic AI — Hawk
+  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
+  · DevOps Engineer — Sanovio
+  · Robotics Software Engineer (m/f/d) – Mobile Robotic Platform — Agilerobotsse
+  · Robotics Platform Software Engineer (m/f/d) — Agilerobotsse
+  · IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/w/d) — KanzleiWerk GmbH
+  · Software Engineer — nice
+  · Systems & AI Engineer (m/w/d) — Volcura GmbH
+  · Applied AI Engineer, Digital Natives — OpenAI
+  · Software Engineer — nice
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
