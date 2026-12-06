@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 6305 条
+  拿到 6369 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -14,11 +14,11 @@
   [OK] Infineon (Neubiberg) (successfactors)
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
-  [OK] Intel (workday)
-  [OK] NVIDIA (workday)
+  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
-  [OK] Adobe (workday)
-  [OK] Micron (workday)
+  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+  [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
   [OK] AMD (phenom)
   [OK] Cloudflare (greenhouse)
   [OK] Palantir (lever)
@@ -44,22 +44,17 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2812 条
+  拿到 2784 条
 
-过滤后 84 / 9117 条符合关键词+地点
+过滤后 89 / 9153 条符合关键词+地点
 
-★ 新职位 12 条
-  · AI/ML Engineer (m/f/d) — Particula
-  · Software Engineer – Robotics Swarming (All Genders) — Skdse
-  · Frontend Engineer - Agentic AI — Hawk
-  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
-  · DevOps Engineer — Sanovio
-  · Robotics Software Engineer (m/f/d) – Mobile Robotic Platform — Agilerobotsse
-  · Robotics Platform Software Engineer (m/f/d) — Agilerobotsse
-  · IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/w/d) — KanzleiWerk GmbH
-  · Software Engineer — nice
-  · Systems & AI Engineer (m/w/d) — Volcura GmbH
-  · Applied AI Engineer, Digital Natives — OpenAI
-  · Software Engineer — nice
+★ 新职位 7 条
+  · E-Commerce Developer – AI & Automation — Kijimea
+  · Software Entwickler:in mit Schwerpunkt GenAI — Mayflower GmbH
+  · Software Engineer, Treasury — Lithic
+  · IT-Consultant (m/w/d) — Leafworks GmbH
+  · Kubernetes Administrator/Private Cloud Engineer (m/w/d) — virtual7 GmbH
+  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
+  · AI Engineer I — Globalizationpartners
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
