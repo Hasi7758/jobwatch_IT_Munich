@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 5201 条
+  拿到 5060 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -14,7 +14,7 @@
   [OK] Infineon (Neubiberg) (successfactors)
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
-  [OK] Intel (workday)
+  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
   [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
   [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
@@ -44,15 +44,21 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2783 条
+  拿到 2799 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 74 / 7984 条符合关键词+地点
+过滤后 71 / 7859 条符合关键词+地点
 
-★ 新职位 4 条
-  · Frontend Engineer — Ideasoft
-  · Fullstack-Softwareentwickler (m/w/d) — Lippe Personal GmbH
-  · Frontend Developer - Angular / React (Mid-Level) — capco
-  · Linux Software Engineer (m/f/d) — Quantum-Systems GmbH
+★ 新职位 10 条
+  · Full-Stack AI Developer (m/w/d) — SCAILE TECHNOLOGIES GmbH
+  · AI Entwickler (m/w/d) — Cyrus Digital GmbH
+  · AI Software Engineer (m/w/d) — Cyrus Digital GmbH
+  · Fashion Designer (m/w/d) – Kollektionsentwicklung — Rare Emotion UG
+  · Full-Stack Entwickler:in (m/w/d) — KassenKompass GmbH
+  · Software Engineer, Applied AI — Circuithub
+  · Software Engineer, Product — Circuithub
+  · Software Engineer, Front End & Design — Circuithub
+  · Software Engineer, Computer Vision — Circuithub
+  · Software Engineer, Robotics — Circuithub
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
