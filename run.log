@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 5060 条
+  拿到 4663 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -44,21 +44,18 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2799 条
+  拿到 2798 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 71 / 7859 条符合关键词+地点
+过滤后 67 / 7461 条符合关键词+地点
 
-★ 新职位 10 条
-  · Full-Stack AI Developer (m/w/d) — SCAILE TECHNOLOGIES GmbH
-  · AI Entwickler (m/w/d) — Cyrus Digital GmbH
-  · AI Software Engineer (m/w/d) — Cyrus Digital GmbH
-  · Fashion Designer (m/w/d) – Kollektionsentwicklung — Rare Emotion UG
-  · Full-Stack Entwickler:in (m/w/d) — KassenKompass GmbH
-  · Software Engineer, Applied AI — Circuithub
-  · Software Engineer, Product — Circuithub
-  · Software Engineer, Front End & Design — Circuithub
-  · Software Engineer, Computer Vision — Circuithub
-  · Software Engineer, Robotics — Circuithub
+★ 新职位 7 条
+  · 1251 Android Developer for Navigation App — Intetics 2
+  · Intermediate Backend Engineer — gitlab
+  · Associate Backend Engineer — gitlab
+  · Agentic AI Software Engineer — Machine Learning Reply
+  · Kubernetes Administrator/Private Cloud Engineer (m/w/d) — virtual7 GmbH
+  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
+  · Flight Control Software Engineer — Helsing
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
