@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 4663 条
+  拿到 4584 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -14,11 +14,11 @@
   [OK] Infineon (Neubiberg) (successfactors)
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
-  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+  [OK] Intel (workday)
+  [OK] NVIDIA (workday)
   [OK] Salesforce (workday)
-  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-  [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
+  [OK] Adobe (workday)
+  [OK] Micron (workday)
   [OK] AMD (phenom)
   [OK] Cloudflare (greenhouse)
   [OK] Palantir (lever)
@@ -44,18 +44,20 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2798 条
+  拿到 2848 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 67 / 7461 条符合关键词+地点
+过滤后 65 / 7432 条符合关键词+地点
 
-★ 新职位 7 条
-  · 1251 Android Developer for Navigation App — Intetics 2
-  · Intermediate Backend Engineer — gitlab
-  · Associate Backend Engineer — gitlab
-  · Agentic AI Software Engineer — Machine Learning Reply
-  · Kubernetes Administrator/Private Cloud Engineer (m/w/d) — virtual7 GmbH
-  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
-  · Flight Control Software Engineer — Helsing
+★ 新职位 9 条
+  · AI Engineer, Agentic AI (m/w/d) — Weiler Consult GmbH
+  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
+  · DevOps Engineer (m/w/d) — Alphapet Ventures GmbH
+  · DevOps Engineer (m/f/d) — Alphapet Ventures GmbH
+  · Machine Learning Engineer (All genders) — Skdse
+  · Platform Engineer, AI Ops — Ensono
+  · Platform Engineer, Agentic AI — Ensono
+  · Software Developer, London, Heathrow UK — Mthreerecruitingportal
+  · .NET Full-Stack Developer — Bromcom Computers Plc
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
