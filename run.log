@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 4584 条
+  拿到 4598 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -14,11 +14,11 @@
   [OK] Infineon (Neubiberg) (successfactors)
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
-  [OK] Intel (workday)
-  [OK] NVIDIA (workday)
+  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
-  [OK] Adobe (workday)
-  [OK] Micron (workday)
+  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+  [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
   [OK] AMD (phenom)
   [OK] Cloudflare (greenhouse)
   [OK] Palantir (lever)
@@ -44,20 +44,17 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2848 条
+  拿到 2817 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 65 / 7432 条符合关键词+地点
+过滤后 65 / 7415 条符合关键词+地点
 
-★ 新职位 9 条
-  · AI Engineer, Agentic AI (m/w/d) — Weiler Consult GmbH
-  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
-  · DevOps Engineer (m/w/d) — Alphapet Ventures GmbH
-  · DevOps Engineer (m/f/d) — Alphapet Ventures GmbH
-  · Machine Learning Engineer (All genders) — Skdse
-  · Platform Engineer, AI Ops — Ensono
-  · Platform Engineer, Agentic AI — Ensono
-  · Software Developer, London, Heathrow UK — Mthreerecruitingportal
-  · .NET Full-Stack Developer — Bromcom Computers Plc
+★ 新职位 6 条
+  · Web Developer | Full Time (m/w/d) — CONROO GmbH
+  · Founding Product Engineer, AI & Full-stack — Eleve Talent
+  · Site Reliability Engineer (m/w/d) — Recare Deutschland GmbH
+  · Java / Neo4j Entwickler (m/w/d) | HR SaaS | Full Remote in D — Kooku
+  · AI Engineer — Ddome
+  · System en Cloud Engineer | Randstad — VDK Groep B.V.
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
