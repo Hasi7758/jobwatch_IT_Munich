@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 4284 条
+  拿到 4365 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -44,20 +44,26 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2739 条
+  拿到 2816 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 64 / 7023 条符合关键词+地点
+过滤后 73 / 7181 条符合关键词+地点
 
-★ 新职位 9 条
-  · Forward Deployed AI Engineer (m/f/d) – Multi-Agent Systems & — advanced engineering GmbH
-  · AI Software Engineer (m/w/d) — Cyrus Digital GmbH
-  · AI Entwickler (m/w/d) — Cyrus Digital GmbH
-  · Software Developer (w/m/d) — Südvolt GmbH
-  · Kubernetes Administrator/Private Cloud Engineer (m/w/d) — virtual7 GmbH
-  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
-  · Platform Engineer — ITQ
-  · Softwareentwickler (m/w/x) C# — K-tronik GmbH
-  · Softwareentwickler (m/w/x) Java/Java FX — K-tronik GmbH
+★ 新职位 15 条
+  · DevOps Engineer (m/f/d) — Alphapet Ventures GmbH
+  · DevOps Engineer (m/w/d) — Alphapet Ventures GmbH
+  · Software Engineer - Perception (m/f/d) — Quantum-Systems GmbH
+  · DevOps Engineer (m/w/d) — Alphapet Ventures GmbH
+  · DevOps Engineer (m/f/d) — Alphapet Ventures GmbH
+  · AI Engineer: LLMs & Applied AI (m/w/d) — Doctario GmbH
+  · Software Engineer: Fullstack & AI (m/w/d) — Doctario GmbH
+  · DevOps Engineer (all genders) — Holidu
+  · Backend Developer (m/w/d) für AMANDOmed (100% Remote) — PraxisServicePlus GmbH
+  · ML Engineer / MLOps – Kubernetes-Betrieb und ML-Modelle in P — Rockstardevelopers GmbH
+  · DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öff — ACT DIGITAL Deutschland GmbH
+  · DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | — ACT DIGITAL Deutschland GmbH
+  · Agentic Software Engineer (m/w/d) - Erneuerbare Energien — Allgeier Inovar Gmbh
+  · Full-Stack Engineer — Reimagine
+  · DevOps Engineer (m/w/d) — Hades
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
