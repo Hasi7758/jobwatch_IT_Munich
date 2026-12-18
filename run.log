@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 4627 条
+  拿到 4645 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -14,11 +14,12 @@
   [OK] Infineon (Neubiberg) (successfactors)
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
-  [OK] Intel (workday)
+  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
   [OK] NVIDIA (workday)
   [OK] Salesforce (workday)
   [OK] Adobe (workday)
-  [OK] Micron (workday)
+  [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
+  [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
   [OK] Cloudflare (greenhouse)
   [OK] Palantir (lever)
@@ -44,17 +45,16 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2858 条
+  拿到 2837 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 77 / 7485 条符合关键词+地点
+过滤后 73 / 7482 条符合关键词+地点
 
-★ 新职位 6 条
+★ 新职位 5 条
+  · Full-Stack Engineer - Shop/Ecosystem — eucalyptus
+  · Backend Engineer, Source Code: Repository Services (Ruby) — gitlab
   · Machine Learning Engineer (m/f/d) — Hilobyaktiia
-  · Forward Deployed Software Engineer — Palantir
-  · Machine Learning Engineer (m/f/d) — Hilobyaktiia
-  · Junior Applied AI Engineer (m/w/d) — Artefactlinkedin
-  · Junior Applied AI Engineer (m/w/d) — Artefact
-  · DevOps Engineer (m/w/d) — Alphapet Ventures GmbH
+  · DevOps Engineer (m/f/d) – Cloud & Kubernetes — Pentadoc Gruppe
+  · SAP Platform Engineer (m/w/d) – BTP, BDC, Cloud & AI — Brainlab
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
