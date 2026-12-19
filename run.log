@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 4645 条
+  拿到 4533 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -15,9 +15,9 @@
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
   [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-  [OK] NVIDIA (workday)
+  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
-  [OK] Adobe (workday)
+  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
   [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
   [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
@@ -45,16 +45,24 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2837 条
+  拿到 2811 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 73 / 7482 条符合关键词+地点
+过滤后 72 / 7344 条符合关键词+地点
 
-★ 新职位 5 条
-  · Full-Stack Engineer - Shop/Ecosystem — eucalyptus
-  · Backend Engineer, Source Code: Repository Services (Ruby) — gitlab
-  · Machine Learning Engineer (m/f/d) — Hilobyaktiia
-  · DevOps Engineer (m/f/d) – Cloud & Kubernetes — Pentadoc Gruppe
-  · SAP Platform Engineer (m/w/d) – BTP, BDC, Cloud & AI — Brainlab
+★ 新职位 13 条
+  · Machine Learning Engineer: Ranking & Personalization — Constructor
+  · Kubernetes Administrator/Private Cloud Engineer (m/w/d) — virtual7 GmbH
+  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
+  · UI/UX Software Engineer — Se3
+  · Forward Deployed Engineer, Applied AI — Se3
+  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
+  · (Junior) Radar Software Engineer for Drone Systems (m/w/d) — Alpineeagle
+  · Full Stack Engineer – Frontend Focus (m/f/d) — Alpineeagle
+  · Fullstack Engineer - AgenticOps (100% Remote) — Tether Operations Limited
+  · Platform Engineer — Manygroup
+  · Software Entwickler (m/w/d) C# / C++ — citema group GmbH
+  · Python AI Cloud Engineer (Contract) — Xdesign
+  · SQL Developer – AI Prompting & Context Engineering — Bromcom Computers Plc
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
