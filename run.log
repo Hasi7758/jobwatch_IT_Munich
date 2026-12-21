@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 4417 条
+  拿到 4561 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -15,7 +15,7 @@
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
   [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-  [OK] NVIDIA (workday)
+  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
   [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
   [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
@@ -45,15 +45,14 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2826 条
+  拿到 2735 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 71 / 7243 条符合关键词+地点
+过滤后 70 / 7296 条符合关键词+地点
 
-★ 新职位 4 条
-  · Full-Stack Engineer (Backend Leaning) - Payments Engineering — ElevenLabs
-  · Full-Stack Engineer (Backend Leaning) - Platform Engineering — ElevenLabs
-  · NLP / Generative AI Engineer (English and French) — Intetics 2
-  · MLOps Engineer (English and French) — Intetics 2
+★ 新职位 3 条
+  · AI Engineer (m/w/d) — Presales Unleashed GmbH
+  · Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) — Netlight
+  · Software Engineer II - Kibana Platform Security — Elastic
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
