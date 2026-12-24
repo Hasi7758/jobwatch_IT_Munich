@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 4508 条
+  拿到 4426 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -45,17 +45,18 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2819 条
+  拿到 2836 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 72 / 7327 条符合关键词+地点
+过滤后 67 / 7262 条符合关键词+地点
 
-★ 新职位 6 条
-  · Software Engineer in Test (f/m/d) — Think Cell
-  · Legal AI Engineer (all genders) — Kertos
-  · AI Research Engineer - Applied AI — Vesoma
-  · Cloud Platform Engineer - Betrieb (m/w/d) — virtual7 GmbH
-  · DevOps Engineer (Observability) — Twilio
-  · Forward Deployed AI Engineer (f/m/d) — Isar Aerospace
+★ 新职位 7 条
+  · Computer Radar Software Engineer for Drone Systems (m/w/d) — Alpineeagle
+  · Forward Deployed AI Engineer (f/m/d) — isaraerospace
+  · Test Automation Engineer with DevOps Skills (m/f/d) — Fioneer
+  · Platform Engineer — Manygroup
+  · AI Engineer (m/w/d) — Natuvion GmbH
+  · Full Stack Developer - Java & React (f/m/d) — ecosio
+  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
