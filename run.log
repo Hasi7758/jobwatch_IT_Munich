@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 3987 条
+  拿到 3616 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -45,13 +45,13 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2826 条
+  拿到 2825 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 61 / 6813 条符合关键词+地点
+过滤后 51 / 6441 条符合关键词+地点
 
 ★ 新职位 2 条
-  · Platform / DevOps / SRE Engineer — European Dynamics
-  · Software Engineer — nCino, Inc.
+  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
+  · DevOps Engineer W/M (remote) 🇪🇺 — Pennylane SAS
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
