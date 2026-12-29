@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 3372 条
+  拿到 3199 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -45,13 +45,14 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2823 条
+  拿到 2807 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 46 / 6195 条符合关键词+地点
+过滤后 42 / 6006 条符合关键词+地点
 
-★ 新职位 2 条
-  · AI Engineer (m/w/d) — Presales Unleashed GmbH
-  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
+★ 新职位 3 条
+  · Full-Stack Engineer - ElevenCreative Enterprise — ElevenLabs
+  · Full-Stack Engineer - Ads Engine — ElevenLabs
+  · Full-Stack Engineer - Creative Agents — ElevenLabs
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
