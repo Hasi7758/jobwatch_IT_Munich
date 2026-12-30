@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 3199 条
+  拿到 2887 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -15,7 +15,7 @@
   [OK] Infineon (München) (successfactors)
   [OK] SAP (successfactors)
   [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+  [OK] NVIDIA (workday)
   [OK] Salesforce (workday)
   [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
   [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
@@ -45,14 +45,17 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2807 条
+  拿到 2811 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 42 / 6006 条符合关键词+地点
+过滤后 40 / 5698 条符合关键词+地点
 
-★ 新职位 3 条
-  · Full-Stack Engineer - ElevenCreative Enterprise — ElevenLabs
-  · Full-Stack Engineer - Ads Engine — ElevenLabs
-  · Full-Stack Engineer - Creative Agents — ElevenLabs
+★ 新职位 6 条
+  · Forward Deployed AI Engineer (m/w/d) — ANGEHEUERT GmbH Personalberatu
+  · Software Engineer - Simulation Platform — Proxima Fusion GmbH
+  · Software Engineer in Test (f/m/d) — thinkcellsoftware
+  · Rust Software Engineer - Rust / C++ (m/f/d) — Quantum-Systems GmbH
+  · Forward Deployed AI Engineer (m/w/d) – Multi-Agent Systems & — advanced engineering GmbH
+  · Flight Simulation Software Engineer (m/f/d) — TYTAN Technologies GmbH
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
