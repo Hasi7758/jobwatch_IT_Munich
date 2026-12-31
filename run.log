@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 2887 条
+  拿到 2616 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -17,7 +17,7 @@
   [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
   [OK] NVIDIA (workday)
   [OK] Salesforce (workday)
-  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+  [OK] Adobe (workday)
   [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
   [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
@@ -45,17 +45,13 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2811 条
+  拿到 2800 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 40 / 5698 条符合关键词+地点
+过滤后 37 / 5416 条符合关键词+地点
 
-★ 新职位 6 条
-  · Forward Deployed AI Engineer (m/w/d) — ANGEHEUERT GmbH Personalberatu
-  · Software Engineer - Simulation Platform — Proxima Fusion GmbH
-  · Software Engineer in Test (f/m/d) — thinkcellsoftware
-  · Rust Software Engineer - Rust / C++ (m/f/d) — Quantum-Systems GmbH
-  · Forward Deployed AI Engineer (m/w/d) – Multi-Agent Systems & — advanced engineering GmbH
-  · Flight Simulation Software Engineer (m/f/d) — TYTAN Technologies GmbH
+★ 新职位 2 条
+  · Cloud Platform Engineer - Betrieb (m/w/d) — virtual7 GmbH
+  · Applied AI Engineer, Large Enterprise — OpenAI
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
