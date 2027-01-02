@@ -1,5 +1,5 @@
 抓取 arbeitnow…
-  拿到 2693 条
+  拿到 2621 条
 抓取公司 ATS…
   [OK] Konux (greenhouse)
   [OK] Isar Aerospace (greenhouse)
@@ -22,7 +22,7 @@
   [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
   [OK] Cloudflare (greenhouse)
-  [失败] Palantir (lever): ReadTimeout HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)
+  [OK] Palantir (lever)
   [OK] Okta (greenhouse)
   [OK] Twilio (greenhouse)
   [OK] GitLab (greenhouse)
@@ -45,15 +45,12 @@
   [OK] HolidayCheck (personio)
   [OK] TNG Technology Consulting (personio)
   [OK] Flix (smartrecruiters)
-  拿到 2467 条
+  拿到 2780 条
+丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 40 / 5160 条符合关键词+地点
+过滤后 40 / 5401 条符合关键词+地点
 
-★ 新职位 5 条
-  · KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, Ty — Rockstardevelopers GmbH
-  · Cloud DevSecOps Engineer – Software Supply Chain Security (m — virtual7 GmbH
-  · Software Developer PLM (.NET / C#) (m/f/d) — Quantum-Systems GmbH
-  · Software Engineer (f/m/d) — Manex AI GmbH
-  · Forward Deployed AI Engineer (m/w/d) — ANGEHEUERT GmbH
+★ 新职位 1 条
+  · Entwicklungsingenieur Konstruktion (m/w/d) — MY Humancapital GmbH
 
 报告已生成: /home/runner/work/jobwatch_IT_Munich/jobwatch_IT_Munich/digest.html
